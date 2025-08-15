@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+.fire-button {
+    display: inline-block;
+    cursor: pointer;
+    user-select: none;
+}
+
+.fire-icon {
+    width: 100px;
+    height: auto;
+    transition: transform 0.2s;
+}
+
+.fire-icon:hover {
+    transform: scale(1.1);
+}
+
+.gif {
+    margin-top: 20px;
+    max-width: 80%;
+    height: auto;
+}
+
+.hidden {
+    display: none;
+}
